@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>GEPROFIST - Cinematic Motion Excellence</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;family=Geist:wght@400;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#141313",
+                        "on-primary": "#313030",
+                        "on-primary-container": "#7b7979",
+                        "on-surface": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "surface-variant": "#353434",
+                        "surface-tint": "#c9c6c5",
+                        "surface-container-low": "#1c1b1b",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "secondary-container": "#474747",
+                        "on-tertiary-container": "#7c7977",
+                        "primary-container": "#0a0a0a",
+                        "inverse-surface": "#e5e2e1",
+                        "outline-variant": "#444748",
+                        "on-surface-variant": "#c4c7c7",
+                        "secondary-fixed": "#e4e2e1",
+                        "secondary": "#c8c6c6",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary": "#32302f",
+                        "on-secondary-fixed-variant": "#474747",
+                        "surface-container": "#201f1f",
+                        "primary": "#c9c6c5",
+                        "on-background": "#e5e2e1",
+                        "tertiary-container": "#0b0a09",
+                        "surface-dim": "#141313",
+                        "outline": "#8e9192",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "background": "#141313",
+                        "tertiary": "#cac6c3",
+                        "on-error": "#690005",
+                        "primary-fixed": "#e5e2e1",
+                        "on-secondary": "#303030",
+                        "inverse-primary": "#5f5e5e",
+                        "surface-container-highest": "#353434",
+                        "inverse-on-surface": "#313030",
+                        "error": "#ffb4ab",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#1d1b1a",
+                        "on-primary-fixed-variant": "#474646",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "tertiary-fixed-dim": "#cac6c3",
+                        "on-secondary-container": "#b6b5b4",
+                        "surface-container-high": "#2b2a2a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary-fixed": "#1c1b1b",
+                        "tertiary-fixed": "#e6e1df"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-max": "1440px",
+                        "margin-mobile": "24px",
+                        "section-gap": "128px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "label-caps": ["Geist"],
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Geist"],
+                        "headline-md": ["Montserrat"],
+                        "body-lg": ["Geist"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #141313; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353434; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #c9c6c5; 
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30">
+    <div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="font-display-lg text-[32px] tracking-tighter text-on-surface flex items-center">
+            <img alt="Owl Logo" class="h-8 w-auto inline-block mr-3 mb-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTb6hGUNG9ULNOfSOgl6FixA1tiuok9ESA3Vm_9bWgDKCRZgog-2Xo7xYarA_4sHJ9JX3N6utmaUNb0JixtxE-1SwZOoWHgxQpdOEkxO5MfL3GrmLM6WtQjSnMBRWjb7WdTwrLvYYz5u70GGDpgvdPHc79xDbJjNjGo0XYzlVEstMikl9FXDqaqwaDS5bLdHTZDJ3p1wMHt38Tb9rf5tPl_dvPf7GtjPYxHaPJ0YHJ-9CqzW4sKxpm3VkRyrecsW3rX-0HG1BnSh2"/>
+            GEPROFIST
+        </div>
+        <div class="hidden md:flex items-center gap-gutter">
+            <a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all duration-500 ease-out" href="#about">About</a>
+            <a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all duration-500 ease-out" href="#gallery">Gallery</a>
+            <a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all duration-500 ease-out" href="#instagram">Instagram</a>
+            <a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all duration-500 ease-out" href="#projects">Projects</a>
+            <a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all duration-500 ease-out" href="#testimonials">Testimonials</a>
+        </div>
+        <a href="https://wa.me/6285171440909?text=Halo%20GEPROFIST,%20saya%20ingin%20bertanya%20tentang%20jasa%20produksi%20film." target="_blank" class="bg-primary text-on-primary px-6 py-3 font-label-caps text-label-caps rounded hover:scale-[1.02] hover:bg-primary-fixed transition-transform duration-300 ease-out">
+            Get in Touch
+        </a>
+    </div>
+</nav>
+
+<!-- Main Content Canvas -->
+<main class="pt-20">
+    <!-- Hero Section -->
+    <section class="relative min-h-[921px] flex items-center justify-center px-margin-mobile md:px-margin-desktop overflow-hidden">
+        <div class="absolute inset-0 bg-surface-container-lowest z-0">
+            <img alt="Cinematic abstract dark room with subtle light beams." class="w-full h-full object-cover opacity-20 mix-blend-luminosity" data-alt="A highly cinematic, abstract representation of a dark editing room or studio space. The image is dominated by deep, rich blacks and charcoal greys (#0A0A0A), typical of a high-end film production environment. Very subtle, diffused silver light beams cut through the darkness, creating a sense of volume and dramatic tension. The mood is sophisticated, authoritative, and focused, perfectly aligning with a premium motion graphics agency aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbHy2wFJkfy0j0p4TxmIRwBkbBuBp6BbnPflgNVXZ_JkmdUrctc1giI5SClVfEEAfxsj1JQ-fHDy631UeKeswcX5-ilRAVEDW9ivVS7Gc4_NebP6zw-mjqKeLVHsc9QJ_VGDhKOBEZ8dhrBAzb7cqaVxq6oI-FjzPwtlSj-7tvvm9aH7y6FLuFkrhDzlHvRG8yQywKhzmg9UqYbKlYhS6iTbDKEJ2DMtMfn4PPFIDXtnTz16jlN-sM4JK0Jj60b37rgkvVc0XAv4n1"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50"></div>
+        </div>
+        <div class="relative z-10 text-center max-w-4xl mx-auto flex flex-col items-center gap-8">
+            <img alt="Owl Logo" class="h-32 w-auto mb-6" src="https://lh3.googleusercontent.com/aida/ADBb0ugOufHAOsOZq1dl9P5L3EBQ6W20BL3dkQ2IbiFUHna82nSEbZShHnWgwJXJpPewS5o7zwkopz34hOLxThy_23hK30Qdlg3lRjRe3ktbudcWq4-tQNdloX-RZvpaUITkUVY6M9VJfnY_649GRhzfXwdqAZTN9TUjJRhn2UTIfRCmyjeqzXMy7-BYDpzWf7AJUGg92PbZFOR5wo7yBUN_eepHo5xAftlWo0C4ZoDIFP-urq4RiDJDUCNj3k0-"/>
+            <h1 class="font-display-lg text-display-lg text-on-surface">
+                GEPROFIST
+            </h1>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+                Generasi produksi film SMK Al Huda Kota Kediri. Crafting high-end motion graphics and visual narratives that demand attention.
+            </p>
+            <div class="flex gap-4 mt-8">
+                <a href="https://wa.me/6285171440909?text=Halo%20GEPROFIST,%20saya%20ingin%20melihat%20Showreel%20terbaru%20Anda." target="_blank" class="bg-primary text-on-primary px-8 py-4 font-label-caps text-label-caps rounded hover:scale-[1.02] hover:bg-primary-fixed transition-transform duration-300 ease-out flex items-center gap-2">
+                    View Showreel
+                    <span class="material-symbols-outlined" data-icon="play_arrow">play_arrow</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-[128px] px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="about">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+            <div class="md:col-span-5 flex flex-col gap-6">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Generasi Produksi Film.</h2>
+                <div class="w-12 h-[2px] bg-primary"></div>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                    GEPROFIST is the vanguard of motion design at SMK Al Huda Kediri. We operate at the intersection of technical precision and artistic vision, creating cinematic experiences that elevate brands and storytelling.
+                </p>
+            </div>
+            <div class="md:col-span-6 md:col-start-7 relative">
+                <div class="aspect-square bg-surface-container rounded-lg overflow-hidden relative border border-outline-variant/30 group hover:border-primary/50 transition-colors duration-500">
+                    <img alt="Abstract motion graphics rendering." class="w-full h-full object-cover mix-blend-luminosity opacity-80 group-hover:opacity-100 transition-opacity duration-500" data-alt="A sleek, high-contrast abstract motion graphics 3D render. The image features smooth, metallic silver geometries intertwining in a dark, empty space. The lighting is dramatic and directional, highlighting the premium finish of the materials against a pure black background. The aesthetic is extremely precise and modern, reflecting high-tier visual effects capabilities." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoFHN-NjmF3iPhjqKfxBPJVSXfqwyrvTQ8F_UVIt9AxOe53TTl0o2gv_TcgVTqEmKfOwfHbr8f8bazE3kcpK3h9H-8Bf9doldYh0yi7b5bZ_33YT-GsGjPCIKf5zIuqzx3buHSPQnc18jYdQMNeIPJ71TP__1902FRryADqE_1nyetTT1UIAK6y7ic_R8viGaO9q3Mwfp6AVZsweihG5Whk4q-VPkkDtst2hr8MJc-Z977ZrYlrpyR3S7zZQWPMcZRpRHAsebyRDQK"/>
+                    <div class="absolute inset-0 bg-primary/5 mix-blend-overlay"></div>
+                    <div class="absolute inset-0 ring-1 ring-inset ring-outline-variant/20 rounded-lg group-hover:ring-primary/30 transition-all duration-500"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-[128px] px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="gallery">
+        <div class="flex flex-col gap-12">
+            <div class="flex flex-col gap-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Galeri</h2>
+                <div class="w-12 h-[2px] bg-primary"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="group relative aspect-video bg-surface-container rounded-lg overflow-hidden cursor-pointer border border-outline-variant/20 hover:border-primary/50 transition-colors duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-surface-container-high to-surface-container-low opacity-50 mix-blend-overlay z-10"></div>
+                    <img alt="Motion Graphic Abstract 1" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq-9FOpdd6w4abzdbaGrvkE11a1w0hzO-S5MMcVA0egHSCm0EkpmlIOQvFiw87PxXuAOm2dSBHDmXlASaKLkGL6_A4yUHd_K-LXyLiB0NnkAKkEUn4QpOc5dNhTbXdlJiio_Pu-SFQkb5lBalmW0XG14l7SASmQOYhqFvAYDrGUGRheVtgDZcOYJ4tr0y0Btdbr4TueuW-Cb0iX17RZlMww3ts99eq6CA2FpLpwBGtkamHwhZSDcpMiZx6fhHIdcQAVtqKAL6m44FT"/>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 bg-background/60 backdrop-blur-sm">
+                        <span class="font-label-caps text-label-caps text-primary border border-primary/50 px-6 py-3 rounded tracking-widest bg-primary/10">View Work</span>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="group relative aspect-video bg-surface-container rounded-lg overflow-hidden cursor-pointer border border-outline-variant/20 hover:border-primary/50 transition-colors duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-surface-container-high to-surface-container-low opacity-50 mix-blend-overlay z-10"></div>
+                    <img alt="Motion Graphic Abstract 2" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP7_JappAhkKnCo6bsa__CLgB6B3C7LYjLYNM38y_FcCfCmuotUDTiC07TCggDtcKh0OM6B3EpJzpXnWGHeHjozl2J7wPfil9edIpzls8aCLTEey7bWZkXGQ6USSvZQNpDciOdlpPNeK8CboWgdj6UFjaZRtEKIrJcShGyCuBdZwTrxnZRpm3KDbciQoTNltS38yC3ObgVi7QhQJpcZWbqumSGNXLLGwuaEFS23ZnVLJFXLLvPySOhNl97QcZ6R07l-Myh0N6VLvgI"/>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 bg-background/60 backdrop-blur-sm">
+                        <span class="font-label-caps text-label-caps text-primary border border-primary/50 px-6 py-3 rounded tracking-widest bg-primary/10">View Work</span>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="group relative aspect-video bg-surface-container rounded-lg overflow-hidden cursor-pointer border border-outline-variant/20 hover:border-primary/50 transition-colors duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-surface-container-high to-surface-container-low opacity-50 mix-blend-overlay z-10"></div>
+                    <img alt="Motion Graphic Abstract 3" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5EID6e5gYQj-A-qaQzdilgYmMrHmpzBxxyDMKcoqAoIL2cx2k-mNN_tZf_l-oiOd0hirVFk6gTmDZ8UsAvjSpq2A1GrTxv-7qsIcyQGmYxFAZ9RU1J24t4B4oukuyWcS0havE9KztGuwEr8q8CeoKiXc8RonPBrfcl5qH8gDfSmIKWKF0ARBlkcaPwfcZo-QzBLlMhHLxBlWsgZ6_j8fBgoGe7VuQctAmQBzqjBnA3NkGc3ht4iRLQ7Wnq9H3--C_WmXBZAauQuYu"/>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 bg-background/60 backdrop-blur-sm">
+                        <span class="font-label-caps text-label-caps text-primary border border-primary/50 px-6 py-3 rounded tracking-widest bg-primary/10">View Work</span>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="group relative aspect-video bg-surface-container rounded-lg overflow-hidden cursor-pointer border border-outline-variant/20 hover:border-primary/50 transition-colors duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-surface-container-high to-surface-container-low opacity-50 mix-blend-overlay z-10"></div>
+                    <img alt="Motion Graphic Abstract 4" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA70-vEMPo-HPggNnfW03I8U3fcQQaWe2pFcvr2LkvIuNoC0_UrqBAzJ-omCn6V_UtuY7DHJg3QyaioDt7yq_4E-uFqJwhBtd0vVnP6zA2_-feAAJEMvX-uWsIumJPbemitFNQyrvnjAkHmrofeoAFWgbVWzBoDXiSMKItfNNGD1TshYPK2P7L3b6nhXNchvaWOC8smQTYCPJCRN7IzzapZPw5bRGHCjfYyywtsOUTpXlQHDU5IqPtSW0CwVkzVjc-7oSYwrO2UaAAV"/>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 bg-background/60 backdrop-blur-sm">
+                        <span class="font-label-caps text-label-caps text-primary border border-primary/50 px-6 py-3 rounded tracking-widest bg-primary/10">View Work</span>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="group relative aspect-video bg-surface-container rounded-lg overflow-hidden cursor-pointer border border-outline-variant/20 hover:border-primary/50 transition-colors duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-surface-container-high to-surface-container-low opacity-50 mix-blend-overlay z-10"></div>
+                    <img alt="Motion Graphic Abstract 5" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqOwBKvMy_AVbYuUHYyFFeYKHS4TsodgDMIf_W410oox73VmUbaG8Bj6VSfKWhifNTJ5n-KWFpveHWPs5-mTN7jSeouv5MaSRDpBuOJf_HDwuGFiEHLspDIwrizm9STXTsH7Q3B1uP-WhLDT5JVAxAUSu6Ydp9JQK7BG_f7W5_4Pac8hsTe69H4U86SCDQGY3gtNk-x8vghRhFHJZ67WAXGfrB8UITyqJeArEdg2r0D7pPv9pXJWq8GuoqpszxxbuGJUgA-aSajoc_"/>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 bg-background/60 backdrop-blur-sm">
+                        <span class="font-label-caps text-label-caps text-primary border border-primary/50 px-6 py-3 rounded tracking-widest bg-primary/10">View Work</span>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="group relative aspect-video bg-surface-container rounded-lg overflow-hidden cursor-pointer border border-outline-variant/20 hover:border-primary/50 transition-colors duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-surface-container-high to-surface-container-low opacity-50 mix-blend-overlay z-10"></div>
+                    <img alt="Motion Graphic Abstract 6" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvxqRo4MfEcjqFQGoFdn15E0IOi-e6AOvkYuRj4yDqwjAsoq-GxyQ_gEJuxYTugUh6q3K95DOa-TkMzaPgqCGCSfI_VBPH3ZqqEfVz3ocEoxzEBFZZDSUp13kTBzz1fYrJx6xZpKVznly_fXB8sa60chOISXfE1uU6mwTvtHiYBR3sYWvieV-ZcYWzfezErB6IjpBbk1uCggRpeIP_ONgLWV8hq0ci0c93gJvW0MsFpxwDfaZH7BxHUqD6rf8Iew2AMpj4ikJ7DX29"/>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 bg-background/60 backdrop-blur-sm">
+                        <span class="font-label-caps text-label-caps text-primary border border-primary/50 px-6 py-3 rounded tracking-widest bg-primary/10">View Work</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW INSTAGRAM SECTION -->
+    <section class="py-[128px] px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto bg-surface/30 border-y border-outline-variant/10" id="instagram">
+        <div class="flex flex-col items-center gap-12">
+            <div class="flex flex-col gap-4 text-center items-center">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Latest on Instagram</h2>
+                <div class="w-12 h-[2px] bg-primary"></div>
+                <p class="font-body-md text-body-md text-on-surface-variant max-w-xl text-center">
+                    Stay updated with our latest behind-the-scenes, reels, and daily updates directly from our social media feed.
+                </p>
+            </div>
+            
+            <div class="w-full max-w-md mx-auto bg-surface-container rounded-xl overflow-hidden border border-outline-variant/30 shadow-2xl">
+                <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYQ494UC8M6/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+                </blockquote>
+            </div>
+            
+            <a href="https://www.instagram.com/smkalhudakdr.sch.id/" target="_blank" class="mt-4 flex items-center gap-2 text-primary font-label-caps text-label-caps hover:text-on-surface transition-colors duration-300">
+                <span class="material-symbols-outlined">open_in_new</span>
+                Follow @smkalhudakdr.sch.id
+            </a>
+        </div>
+    </section>
+    <!-- END INSTAGRAM SECTION -->
+
+    <!-- Projects Section -->
+    <section class="py-[128px] px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="projects">
+        <div class="flex flex-col gap-16">
+            <div class="flex flex-col gap-4 text-center items-center">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Projects</h2>
+                <div class="w-12 h-[2px] bg-primary"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- Project 1 -->
+                <div class="flex flex-col gap-6 group cursor-pointer">
+                    <div class="aspect-[4/3] bg-surface-container rounded-lg overflow-hidden border border-outline-variant/20 group-hover:border-primary/50 transition-colors duration-500">
+                        <img alt="Project 1 Thumbnail" class="w-full h-full object-cover grayscale opacity-70 group-hover:scale-105 group-hover:opacity-100 transition-all duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJK3zEmdYn4bLCeUGgVow388Bs2d3eB50kq-wRSSlWoa1k814mfeiqAa9b9rem2PdIb7_bYnJjNhvq1b8-cWzP0k7hakcyMWjs3jNqvMYVD98m6FeZbtetuQe-uk1UBopRlDWV4jFVsCDg3rBw2aEOrCeOHJ_htT4-ihb8yvvnxYO08pN6UwfTd8rH5YJQ4NPmCHziI4BPta85_ILlPMe5GYuer_kEHQgKVZfjwARjArKLZ8xhJKx9NKhNeA8bpdnIvt8tCKrFWOsf"/>
+                        <div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/5 mix-blend-overlay transition-colors duration-500 pointer-events-none"></div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <span class="font-label-caps text-label-caps text-primary">Motion Identity</span>
+                        <h3 class="font-headline-lg text-[32px] text-on-surface group-hover:text-primary transition-colors duration-300">Neon Flux Sequence</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant max-w-md">A comprehensive kinetic typography and 3D modeling package designed for an upcoming regional e-sports tournament broadcast.</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="flex flex-col gap-6 group cursor-pointer md:mt-16">
+                    <div class="aspect-[4/3] bg-surface-container rounded-lg overflow-hidden border border-outline-variant/20 group-hover:border-primary/50 transition-colors duration-500">
+                        <img alt="Project 2 Thumbnail" class="w-full h-full object-cover grayscale opacity-70 group-hover:scale-105 group-hover:opacity-100 transition-all duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA19gao3qPSJ7ocwVvrz1JH3W_RIVkx0uE7qh5GswWTVf3b5nK25j3z2HfwnrP4UQCZQm6EsISbH6JUpmqLHUSj8oaLBSOtgAdnPGC4L7vuQuu5myf3k87DFgAndVmf_Ww5cyOKRf3Hqk8Mqz-2dkswp_qigJliu4wcdByEwOvZoNZD9sk_NBDL48Cj-RHvhz9GSyd5FupD7Jsq37iuaIkiknRtQ7fZldqmd6RJhuv7EQSTUAYw1BHM0HCqusK2kgvQmsDUbQEkEkeE"/>
+                        <div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/5 mix-blend-overlay transition-colors duration-500 pointer-events-none"></div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <span class="font-label-caps text-label-caps text-primary">VFX &amp; Compositing</span>
+                        <h3 class="font-headline-lg text-[32px] text-on-surface group-hover:text-primary transition-colors duration-300">Echoes in Void</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant max-w-md">Short film title sequence utilizing advanced fluid simulations and rigorous color grading to establish a dark, atmospheric tone.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-[128px] px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="testimonials">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+            <div class="md:col-span-4 flex flex-col gap-4">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Testimoni</h2>
+                <div class="w-12 h-[2px] bg-primary"></div>
+                <p class="font-body-md text-body-md text-on-surface-variant">Hear from the partners and clients who have experienced our cinematic standard.</p>
+            </div>
+            <div class="md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                <div class="flex flex-col gap-6 p-8 border border-outline-variant/30 rounded-lg bg-surface-container/30 hover:border-primary/40 transition-colors duration-300 relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-primary transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
+                    <span class="material-symbols-outlined text-primary/70 text-4xl" data-icon="format_quote">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface italic">"The level of detail and understanding of cinematic lighting GEPROFIST brought to our campaign was exceptional. They truly act as a professional studio."</p>
+                    <div class="flex flex-col gap-1 mt-auto pt-4">
+                        <span class="font-headline-lg text-[24px] text-on-surface">Budi Santoso</span>
+                        <span class="font-label-caps text-label-caps text-primary">Creative Director, Kediri Arts</span>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6 p-8 border border-outline-variant/30 rounded-lg bg-surface-container/30 hover:border-primary/40 transition-colors duration-300 relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-primary transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
+                    <span class="material-symbols-outlined text-primary/70 text-4xl" data-icon="format_quote">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface italic">"A brilliant team of young talents. Their motion graphics gave our regional broadcast the premium, high-end feel we were aiming for."</p>
+                    <div class="flex flex-col gap-1 mt-auto pt-4">
+                        <span class="font-headline-lg text-[24px] text-on-surface">Siti Rahma</span>
+                        <span class="font-label-caps text-label-caps text-primary">Producer, Jatim Media</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-[128px] px-margin-mobile md:px-margin-desktop bg-surface-container-high relative overflow-hidden border-t border-outline-variant/20" id="cta">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-background/80 pointer-events-none"></div>
+        <div class="absolute inset-0 bg-primary/5 mix-blend-overlay"></div>
+        <div class="relative z-10 flex flex-col items-center text-center max-w-3xl mx-auto gap-8">
+            <h2 class="font-display-lg text-[48px] md:text-display-lg text-on-surface leading-tight">Ready to Elevate Your Visuals?</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                Partner with GEPROFIST to bring cinematic quality and uncompromising precision to your next project.
+            </p>
+            <a href="https://wa.me/6285171440909?text=Halo%20GEPROFIST,%20saya%20siap%20untuk%20memulai%20proyek%20baru." target="_blank" class="bg-primary text-on-primary px-10 py-5 font-label-caps text-label-caps rounded hover:scale-[1.02] hover:bg-primary-fixed transition-transform duration-300 ease-out mt-4">
+                Start Your Project
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/30">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-gutter py-[64px] px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="font-display-lg text-[32px] tracking-tighter text-on-surface">
+            GEPROFIST
+        </div>
+        <div class="flex items-center gap-8">
+            <a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="https://www.instagram.com/smkalhudakdr.sch.id/" target="_blank">Instagram</a>
+            <a class="text-on-surface-variant font-label-caps text'
